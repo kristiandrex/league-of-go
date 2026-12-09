@@ -1,5 +1,5 @@
 {
- "version": "16.23.1",
+ "version": "16.24.1",
  "champions": [
   {
    "id": "Aatrox",
@@ -8315,6 +8315,10 @@
     {
      "name": "iG Fiora (Elite)",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Fiora_108.jpg"
+    },
+    {
+     "name": "Soaring Sword Fiora (Aureate)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Fiora_109.jpg"
     }
    ],
    "new": false
@@ -10909,6 +10913,10 @@
     {
      "name": "Porcelain Irelia (Lustrous)",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Irelia_72.jpg"
+    },
+    {
+     "name": "Divine Sword Irelia (Cloudmist)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Irelia_73.jpg"
     }
    ],
    "new": false
@@ -11381,6 +11389,10 @@
     {
      "name": "Coven Janna (Pearl)",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Janna_73.jpg"
+    },
+    {
+     "name": "Sacred Sword Janna (Windborn)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Janna_74.jpg"
     }
    ],
    "new": false
@@ -20641,6 +20653,42 @@
     {
      "name": "Sunken Shadows Nami",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_68.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_69.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Ruby)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_70.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Catseye)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_71.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Amethyst)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_72.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Emerald)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_73.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Turquoise)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_74.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Rose Quartz)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_75.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Pearl)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_76.jpg"
+    },
+    {
+     "name": "Winter Wonder Nami (Obsidian)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Nami_77.jpg"
     }
    ],
    "new": false
@@ -25459,6 +25507,46 @@
     {
      "name": "Battle Bunny Prime Riven (Paragon)",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_72.jpg"
+    },
+    {
+     "name": "Victorious Riven",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_73.jpg"
+    },
+    {
+     "name": "Victorious Riven (Bronze)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_74.jpg"
+    },
+    {
+     "name": "Victorious Riven (Silver)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_75.jpg"
+    },
+    {
+     "name": "Victorious Riven (Gold)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_76.jpg"
+    },
+    {
+     "name": "Victorious Riven (Platinum)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_77.jpg"
+    },
+    {
+     "name": "Victorious Riven (Emerald)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_78.jpg"
+    },
+    {
+     "name": "Victorious Riven (Diamond)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_79.jpg"
+    },
+    {
+     "name": "Victorious Riven (Master)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_80.jpg"
+    },
+    {
+     "name": "Victorious Riven (Grandmaster)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_81.jpg"
+    },
+    {
+     "name": "Victorious Riven (Challenger)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Riven_82.jpg"
     }
    ],
    "new": false
@@ -29365,6 +29453,10 @@
     {
      "name": "Ocean Song Soraka (Pearl)",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Soraka_71.jpg"
+    },
+    {
+     "name": "Immortal Journey Soraka (Halcyon)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Soraka_72.jpg"
     }
    ],
    "new": false
@@ -34921,6 +35013,42 @@
     {
      "name": "Spirit Blossom Springs Volibear (Rose Quartz)",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_37.jpg"
+    },
+    {
+     "name": "Snow Day Volibear",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_38.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Ruby)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_39.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Sapphire)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_40.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Citrine)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_41.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Tanzanite)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_42.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Rose Quartz)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_43.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Obsidian)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_44.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Pearl)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_45.jpg"
+    },
+    {
+     "name": "Snow Day Volibear (Emerald)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Volibear_46.jpg"
     }
    ],
    "new": false
@@ -36851,6 +36979,42 @@
     {
      "name": "High Noon Yorick (Pearl)",
      "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_58.jpg"
+    },
+    {
+     "name": "Santa Yorick",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_59.jpg"
+    },
+    {
+     "name": "Santa Yorick (Ruby)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_60.jpg"
+    },
+    {
+     "name": "Santa Yorick (Sapphire)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_61.jpg"
+    },
+    {
+     "name": "Santa Yorick (Catseye)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_62.jpg"
+    },
+    {
+     "name": "Santa Yorick (Tanzanite)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_63.jpg"
+    },
+    {
+     "name": "Santa Yorick (Rose Quartz)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_64.jpg"
+    },
+    {
+     "name": "Santa Yorick (Obsidian)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_65.jpg"
+    },
+    {
+     "name": "Santa Yorick (Pearl)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_66.jpg"
+    },
+    {
+     "name": "Santa Yorick (Emerald)",
+     "url": "https://ddragon.leagueoflegends.com/cdn/img/champion/splash/Yorick_67.jpg"
     }
    ],
    "new": false
